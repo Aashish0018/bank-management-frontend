@@ -1,0 +1,43 @@
+.wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.wrap svg {
+  display: block;
+}
+
+.tonePurple {
+  background: #ede7f6;
+  color: #5e35b1;
+}
+
+.toneOrange {
+  background: #fff3e0;
+  color: #ef6c00;
+}
+
+.toneYellow {
+  background: #fffde7;
+  color: #f9a825;
+}
+
+.toneTeal {
+  background: #e0f2f1;
+  color: #00897b;
+}
+
+.toneBrown {
+  background: #efebe9;
+  color: #6d4c41;
+}
+
+.toneGray {
+  background: #f3f4f6;
+  color: #6b7280;
+}

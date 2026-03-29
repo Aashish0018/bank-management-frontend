@@ -1,0 +1,49 @@
+:root {
+  --color-primary: #0a254d;
+  --color-primary-light: #1a3a6e;
+  --color-bg: #f4f7f9;
+  --color-surface: #ffffff;
+  --color-success: #28a745;
+  --color-gold: #e8b923;
+  --color-text: #1a2332;
+  --color-text-muted: #6b7280;
+  --color-border: #e5e7eb;
+  --color-toggle-active-bg: #e8eef5;
+  --color-toggle-active-border: #4a6fa5;
+  --color-toggle-active-text: #3d6fad;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --shadow-card: 0 4px 24px rgba(10, 37, 77, 0.07);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.5;
+}
+
+button {
+  font-family: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
